@@ -1,0 +1,6 @@
+Pedro Nahuelpan;14321987-5;Naturaleza;8;Frutillar;Los Lagos
+Ana Catrilef;16543210-K;Gastronomico;5;Puerto Varas;Los Lagos
+Rosa Painen;15678901-3;Cultural;12;Llanquihue;Los Lagos
+Carlos Munoz;12345678-9;Lacustre;3;Puerto Octay;Los Lagos
+Maria Soto;98765432-1;Gastronomico;10;Frutillar;Los Lagos
+Jorge Alvarado;11222333-4;Naturaleza;6;Calbuco;Los Lagos
